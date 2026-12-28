@@ -1,0 +1,312 @@
+{
+  "browser": "Edg/159.0.4402.78",
+  "mode": "isolated Edge native input and forced-colors emulation; mobile touch is emulated",
+  "total": 32,
+  "passed": 32,
+  "results": [
+    {
+      "viewport": {
+        "w": 1280,
+        "h": 900,
+        "mobile": false
+      },
+      "checks": [
+        {
+          "id": "SC1",
+          "label": "All viewport, document, catalogue and detail containers share palette and native thin/8px parts",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC2",
+          "label": "Viewport does not overflow horizontally",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC3",
+          "label": "Native mouse wheel scrolls page",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC4",
+          "label": "Native page scrollbar thumb drag moves document",
+          "passed": true,
+          "actual": {
+            "ok": true,
+            "before": 150,
+            "after": 352,
+            "bar": 8,
+            "pointer": {
+              "x": 1276,
+              "y": 310,
+              "end": 415
+            }
+          }
+        },
+        {
+          "id": "SC5",
+          "label": "Native keyboard Page Down moves page",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC6",
+          "label": "Course detail is scrollable, fits viewport and shares theme",
+          "passed": true,
+          "actual": {
+            "themed": true,
+            "scrollHeight": 1064,
+            "clientHeight": 866,
+            "scrollWidth": 810,
+            "clientWidth": 810,
+            "right": 1050,
+            "left": 230,
+            "innerWidth": 1280,
+            "rail": "8px",
+            "thumb": "rgb(145, 167, 189)",
+            "track": "rgb(231, 235, 237)",
+            "button": "none",
+            "scrollbarWidth": "auto",
+            "scrollbarColor": "auto"
+          }
+        },
+        {
+          "id": "SC7",
+          "label": "Native mouse wheel moves the course detail",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC8",
+          "label": "Native dialog scrollbar thumb drag moves reading content",
+          "passed": true,
+          "actual": {
+            "ok": true,
+            "before": 140,
+            "after": 83,
+            "bar": 8,
+            "pointer": {
+              "x": 1045,
+              "y": 483,
+              "end": 437
+            }
+          }
+        },
+        {
+          "id": "SC9",
+          "label": "Native keyboard Page Down scrolls detail",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC10",
+          "label": "Forced-colors returns native system scrollbar sizing and color",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC11",
+          "label": "Esc still closes dialog and restores origin after scrolling",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC12",
+          "label": "Zero UI exceptions and zero external requests",
+          "passed": true,
+          "actual": true
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "w": 768,
+        "h": 900,
+        "mobile": false
+      },
+      "checks": [
+        {
+          "id": "SC1",
+          "label": "All viewport, document, catalogue and detail containers share palette and native thin/8px parts",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC2",
+          "label": "Viewport does not overflow horizontally",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC3",
+          "label": "Native mouse wheel scrolls page",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC4",
+          "label": "Native page scrollbar thumb drag moves document",
+          "passed": true,
+          "actual": {
+            "ok": true,
+            "before": 150,
+            "after": 398,
+            "bar": 8,
+            "pointer": {
+              "x": 764,
+              "y": 254,
+              "end": 359
+            }
+          }
+        },
+        {
+          "id": "SC5",
+          "label": "Native keyboard Page Down moves page",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC6",
+          "label": "Course detail is scrollable, fits viewport and shares theme",
+          "passed": true,
+          "actual": {
+            "themed": true,
+            "scrollHeight": 1102,
+            "clientHeight": 866,
+            "scrollWidth": 720,
+            "clientWidth": 720,
+            "right": 749,
+            "left": 19,
+            "innerWidth": 768,
+            "rail": "8px",
+            "thumb": "rgb(145, 167, 189)",
+            "track": "rgb(231, 235, 237)",
+            "button": "none",
+            "scrollbarWidth": "auto",
+            "scrollbarColor": "auto"
+          }
+        },
+        {
+          "id": "SC7",
+          "label": "Native mouse wheel moves the course detail",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC8",
+          "label": "Native dialog scrollbar thumb drag moves reading content",
+          "passed": true,
+          "actual": {
+            "ok": true,
+            "before": 140,
+            "after": 208,
+            "bar": 8,
+            "pointer": {
+              "x": 744,
+              "y": 467,
+              "end": 521
+            }
+          }
+        },
+        {
+          "id": "SC9",
+          "label": "Native keyboard Page Down scrolls detail",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC10",
+          "label": "Forced-colors returns native system scrollbar sizing and color",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC11",
+          "label": "Esc still closes dialog and restores origin after scrolling",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC12",
+          "label": "Zero UI exceptions and zero external requests",
+          "passed": true,
+          "actual": true
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "w": 390,
+        "h": 844,
+        "mobile": true
+      },
+      "checks": [
+        {
+          "id": "SC1",
+          "label": "All viewport, document, catalogue and detail containers share palette and native thin/8px parts",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC2",
+          "label": "Viewport does not overflow horizontally",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC3",
+          "label": "Native touch swipe scrolls page",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC6",
+          "label": "Course detail is scrollable, fits viewport and shares theme",
+          "passed": true,
+          "actual": {
+            "themed": true,
+            "scrollHeight": 1291,
+            "clientHeight": 810,
+            "scrollWidth": 350,
+            "clientWidth": 350,
+            "right": 371,
+            "left": 19,
+            "innerWidth": 390,
+            "rail": "8px",
+            "thumb": "rgb(183, 197, 211)",
+            "track": "rgb(231, 235, 237)",
+            "button": "none",
+            "scrollbarWidth": "thin",
+            "scrollbarColor": "rgb(183, 197, 211) rgb(231, 235, 237)"
+          }
+        },
+        {
+          "id": "SC7",
+          "label": "Native touch swipe moves the course detail",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC10",
+          "label": "Forced-colors returns native system scrollbar sizing and color",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC11",
+          "label": "Esc still closes dialog and restores origin after scrolling",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "SC12",
+          "label": "Zero UI exceptions and zero external requests",
+          "passed": true,
+          "actual": true
+        }
+      ]
+    }
+  ]
+}

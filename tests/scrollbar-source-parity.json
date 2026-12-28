@@ -1,0 +1,25 @@
+{
+  "unchanged_source_files": [
+    "assets/art/color.svg",
+    "assets/art/grid.svg",
+    "assets/art/light.svg",
+    "assets/art/mark.svg",
+    "assets/art/state.svg",
+    "assets/art/type.svg",
+    "assets/art/water.svg",
+    "assets/course-data.json",
+    "assets/design-reference.svg",
+    "assets/inputs.md",
+    "index.html",
+    "reference/README.md",
+    "reference/app.js",
+    "reference/course-data.js",
+    "reference/index.html"
+  ],
+  "changed_source_files": [
+    "reference/style.css"
+  ],
+  "only_scrollbar_block_changed": true,
+  "base_style_sha256": "04520c8497a977c67b900424b8f7f16f6d1825079ba0193bad4fab55525cc9db",
+  "candidate_style_sha256": "7160029fa0e1de9b3849d3a6a7294b5c8f100aa33d7fa50f363d59fdf0f54468"
+}

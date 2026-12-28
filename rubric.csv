@@ -1,0 +1,17 @@
+id,requirement,dimension,yes_if,procedure,check_ids,result
+C01,R01/R10,结构和数据,一个目录具备需求、数据/图版、参考实现、rubric、测试和来源许可；JSON与JS包装一致，六门/18章且章节ID唯一。,检查根 README、brief、assets、reference、tests、licenses；运行静态检查。,S01;S02;S03;F01,PASS
+C02,R02,离线启动,直接移至任意干净本地目录打开根index后显示6门；不依赖网络、框架或服务，无页面异常。,从独立浏览器打开根 index.html，查结果数及CDP网络/异常。,S04;F01;Q01;Q02,PASS
+C03,R09,视觉结构与图片,1280宽三等列、768双列、390单列，卡片不相交；原绘图加载6/6，图文可辨识，无横向溢出。,按三个视口看home/full截图，测几何和自然图宽。,V01;V02;V03;S07,PASS
+C04,R03,类别,"All 6门；Design=type,color；Science=water,light；Code=grid,state，每次仅一个按钮选中，提示数准确。",依次点击All、Design、Science、Code，核标题ID与aria-pressed。,F01;F03-Design;F03-Science;F03-Code,PASS
+C05,R03,检索与交集,"输入两侧空格的 wAtEr 得water；配Science仍water；配Design无结果；cOdE 得grid,state。",实际输入关键词并改变题类。,F04;F05;F06;F08,PASS
+C06,R04,空态恢复,无结果时显示0 courses和Clear filters；点击清空搜索、回All和6门，并恢复搜索焦点。,Design+water，点击Clear filters。,F06;F07,PASS
+C07,R05,详情完整,六门均可打开，标题/概要/图与数据逐条一致；各显示3章且ID、标题、知识、练习与输入一致。,逐个打开六门；核对内容后关闭。,F09;F17-type;F17-water;F17-grid;F17-color;F17-light;F17-state;V04,PASS
+C08,R06,章节可逆,清洁初始0/3；勾第1章到1/3，再取消回0/3，且全局同步0/18→1/18→0/18。,键盘Space对Water第1章切换两次，核DOM、meter及总计。,F02;F10;F11,PASS
+C09,R06,上限与精确身份,三章勾完3/3且全站已完成1门，一个取消后二章仍勾选、计数2/3，不超过3；保存的布尔身份准确。,勾Water三章再取消首章，核进度与本地存储数组。,F12;F13;F14,PASS
+C10,R07,持久化,"重新导航后Water仍2/3、Type为0，详情保留false,true,true勾选。",从根入口重新导航，重新打开Water。,F15;F16,PASS
+C11,R06/R07,跨课与重置,Water两章加Type一章=总3/18，相互独立；Reset progress将全部18项归零，再加载仍0。,勾Type一章，核新合计，点击Reset progress并重新导航。,F18;F19;F20,PASS
+C12,R08,键盘标签和焦点,分类分组、搜索标签、结果live，主要触控目标≥44px；Enter打开、Tab到首章且有焦点轮廓、Space切换、Escape或按钮关闭并返回触发控件。,实际键鼠与模拟触屏控制，逐个打开关闭六门。,A01;A02;A03;A04;A05-type;A05-water;A05-grid;A05-color;A05-light;A05-state;F10,PASS
+C13,R09,详情响应式及可读,三个视口弹窗在屏内、有正确宽度、图文和三章列表；阅读内容无需横向滚动。,检查详情 screenshot及dialog几何，核真实文章。,V04;F09;F17-type;F17-water;F17-grid;F17-color;F17-light;F17-state;S07,PASS
+C14,R08/R09,基本对比与独立素材,主要正文、元信息、按钮文本对比满足4.5:1；6个图版及标识SVG合法，零远程素材和第三方文件。,核颜色对笔和XML/本地相对路径。,S03;S04;S05,PASS
+C15,R10,证据与许可,3个视口各43条真实浏览器断言，合计129/129；18实际PNG，具备二元rubric、源图/输入、出处与训练评测改编范围说明；包清单SHA正确。,复核浏览器JSON、路径清单和验收截图，阅读licenses.md。,S01;S06;S07;S08;S09,PASS
+C16,R08/R09/R11,主题滚动条,页面与详情使用统一低饱和墨蓝灰与纸色轨道；桌面8px无箭头，桌面鼠标滚轮/真实拖动/Page Down、手机触屏以及系统高对比均正常；无横向溢出、无其他功能变化。,三尺寸直接打开，实际滚动、拖动、悬停、键盘、触屏测试及强制颜色演示。,S10;SC1;SC2;SC3;SC4;SC5;SC6;SC7;SC8;SC9;SC10;SC11;SC12;SC_HOVER,PASS

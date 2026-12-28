@@ -1,0 +1,75 @@
+{
+  "total": 10,
+  "passed": 10,
+  "results": [
+    {
+      "id": "S01",
+      "label": "Four parts, run files, test and rights documents",
+      "passed": true,
+      "actual": true
+    },
+    {
+      "id": "S02",
+      "label": "Exactly six synthetic courses, 18 chapters, matching input and JS",
+      "passed": true,
+      "actual": true
+    },
+    {
+      "id": "S03",
+      "label": "Seven unique original SVG assets and design reference use local vector XML",
+      "passed": true,
+      "actual": true
+    },
+    {
+      "id": "S04",
+      "label": "Root entry, local references and no network methods or remote assets",
+      "passed": true,
+      "actual": true
+    },
+    {
+      "id": "S05",
+      "label": "Eight core text/background contrast pairs at least 4.5:1",
+      "passed": true,
+      "actual": {
+        "ink on paper": 11.51,
+        "muted on paper": 5.28,
+        "body on card": 5.78,
+        "topic on white": 7.7,
+        "blue button on pale": 7.42,
+        "active filter white": 7.7,
+        "fieldbook secondary label": 6.78,
+        "fieldbook heading": 10.79
+      }
+    },
+    {
+      "id": "S06",
+      "label": "Real browser results 129/129; all check identifiers present and zero errors/outbound",
+      "passed": true,
+      "actual": true
+    },
+    {
+      "id": "S07",
+      "label": "Eighteen real PNG screenshots at exact viewports",
+      "passed": true,
+      "actual": true
+    },
+    {
+      "id": "S08",
+      "label": "New work provenance and approved AI training/evaluation/adaptation scope",
+      "passed": true,
+      "actual": true
+    },
+    {
+      "id": "S10",
+      "label": "32 native scrollbar checks, hover pixels, source parity and visual comparisons",
+      "passed": true,
+      "actual": true
+    },
+    {
+      "id": "S09",
+      "label": "Complete final file hashes and all sixteen rubric rows PASS",
+      "passed": true,
+      "actual": true
+    }
+  ]
+}

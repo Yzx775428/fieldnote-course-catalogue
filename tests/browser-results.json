@@ -1,0 +1,834 @@
+{
+  "timestamp": "2026-12-28T12:36:15.569Z",
+  "browser": "Edg/159.0.4402.78",
+  "mode": "Local file entry, isolated browser profile; touch emulation is not a physical phone",
+  "total": 129,
+  "passed": 129,
+  "results": [
+    {
+      "viewport": {
+        "w": 1280,
+        "h": 900,
+        "mobile": false
+      },
+      "dimensions": {
+        "width": 1280,
+        "height": 900,
+        "client": 1272,
+        "scroll": 1272
+      },
+      "checks": [
+        {
+          "id": "V01",
+          "label": "Viewport dimensions and no horizontal page overflow",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F01",
+          "label": "Exact six cards and canonical data order",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V02",
+          "label": "Three desktop, two tablet, one phone column with disjoint card geometry",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A01",
+          "label": "Named filter group, label for search, live count and 44px touch targets",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V03",
+          "label": "Six local vector images loaded with nonempty alt texts",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F02",
+          "label": "All progress begins at zero in clean browser state",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F03-Design",
+          "label": "Design gives the exact two records and its single pressed button",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F03-Science",
+          "label": "Science gives the exact two records and its single pressed button",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F03-Code",
+          "label": "Code gives the exact two records and its single pressed button",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F04",
+          "label": "Case-insensitive title search with surrounding spaces",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F05",
+          "label": "Science plus keyword water yields exact intersection",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F06",
+          "label": "Design plus keyword water yields zero and clear-filters action",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F07",
+          "label": "Clear restores All, empty search, six cards and search focus",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F08",
+          "label": "Topic search returns the two Code courses",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A02",
+          "label": "Enter opens intended course and focuses labeled close",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V04",
+          "label": "Dialog within viewport and body not horizontally overflowing",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F09",
+          "label": "Water detail matches data and exactly three independently labelled chapter checkboxes",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03",
+          "label": "Keyboard Tab moves to the first chapter with a visible focus outline",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10",
+          "label": "Keyboard Space toggles first chapter exactly 0/3 \u2192 1/3 and overall 1/18",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F11",
+          "label": "Toggling same checkbox again returns 1/3 \u2192 0/3",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F12",
+          "label": "All three checked caps at exactly 3/3; course complete 1/6",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F13",
+          "label": "Individual reversal leaves the other two checked and count 2/3",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F14",
+          "label": "Local storage records exact checked identity and no other course completion",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A04",
+          "label": "Escape closes reading view and restores originating course button focus",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F15",
+          "label": "Fresh navigation keeps precise 2/3 progress, other course zero",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F16",
+          "label": "Reopened detail retains the two exact saved checkbox identities",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-type",
+          "label": "Every detail matches the canonical title, art and all chapter text for type",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-type",
+          "label": "Close button returns focus for course type",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-water",
+          "label": "Every detail matches the canonical title, art and all chapter text for water",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-water",
+          "label": "Close button returns focus for course water",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-grid",
+          "label": "Every detail matches the canonical title, art and all chapter text for grid",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-grid",
+          "label": "Close button returns focus for course grid",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-color",
+          "label": "Every detail matches the canonical title, art and all chapter text for color",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-color",
+          "label": "Close button returns focus for course color",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-light",
+          "label": "Every detail matches the canonical title, art and all chapter text for light",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-light",
+          "label": "Close button returns focus for course light",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-state",
+          "label": "Every detail matches the canonical title, art and all chapter text for state",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-state",
+          "label": "Close button returns focus for course state",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F18",
+          "label": "Progress across two courses is independent and summed",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F19",
+          "label": "Reset zeroes all 18 flags and all progress displays",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F20",
+          "label": "Reload after reset remains zero",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "Q01",
+          "label": "No runtime exception or console error in the exercised paths",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "Q02",
+          "label": "No outbound HTTP/HTTPS/WS requests in file mode",
+          "passed": true,
+          "actual": true
+        }
+      ],
+      "errors": [],
+      "externalRequests": []
+    },
+    {
+      "viewport": {
+        "w": 768,
+        "h": 900,
+        "mobile": false
+      },
+      "dimensions": {
+        "width": 768,
+        "height": 900,
+        "client": 760,
+        "scroll": 760
+      },
+      "checks": [
+        {
+          "id": "V01",
+          "label": "Viewport dimensions and no horizontal page overflow",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F01",
+          "label": "Exact six cards and canonical data order",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V02",
+          "label": "Three desktop, two tablet, one phone column with disjoint card geometry",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A01",
+          "label": "Named filter group, label for search, live count and 44px touch targets",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V03",
+          "label": "Six local vector images loaded with nonempty alt texts",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F02",
+          "label": "All progress begins at zero in clean browser state",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F03-Design",
+          "label": "Design gives the exact two records and its single pressed button",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F03-Science",
+          "label": "Science gives the exact two records and its single pressed button",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F03-Code",
+          "label": "Code gives the exact two records and its single pressed button",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F04",
+          "label": "Case-insensitive title search with surrounding spaces",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F05",
+          "label": "Science plus keyword water yields exact intersection",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F06",
+          "label": "Design plus keyword water yields zero and clear-filters action",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F07",
+          "label": "Clear restores All, empty search, six cards and search focus",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F08",
+          "label": "Topic search returns the two Code courses",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A02",
+          "label": "Enter opens intended course and focuses labeled close",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V04",
+          "label": "Dialog within viewport and body not horizontally overflowing",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F09",
+          "label": "Water detail matches data and exactly three independently labelled chapter checkboxes",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03",
+          "label": "Keyboard Tab moves to the first chapter with a visible focus outline",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10",
+          "label": "Keyboard Space toggles first chapter exactly 0/3 \u2192 1/3 and overall 1/18",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F11",
+          "label": "Toggling same checkbox again returns 1/3 \u2192 0/3",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F12",
+          "label": "All three checked caps at exactly 3/3; course complete 1/6",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F13",
+          "label": "Individual reversal leaves the other two checked and count 2/3",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F14",
+          "label": "Local storage records exact checked identity and no other course completion",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A04",
+          "label": "Escape closes reading view and restores originating course button focus",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F15",
+          "label": "Fresh navigation keeps precise 2/3 progress, other course zero",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F16",
+          "label": "Reopened detail retains the two exact saved checkbox identities",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-type",
+          "label": "Every detail matches the canonical title, art and all chapter text for type",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-type",
+          "label": "Close button returns focus for course type",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-water",
+          "label": "Every detail matches the canonical title, art and all chapter text for water",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-water",
+          "label": "Close button returns focus for course water",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-grid",
+          "label": "Every detail matches the canonical title, art and all chapter text for grid",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-grid",
+          "label": "Close button returns focus for course grid",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-color",
+          "label": "Every detail matches the canonical title, art and all chapter text for color",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-color",
+          "label": "Close button returns focus for course color",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-light",
+          "label": "Every detail matches the canonical title, art and all chapter text for light",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-light",
+          "label": "Close button returns focus for course light",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-state",
+          "label": "Every detail matches the canonical title, art and all chapter text for state",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-state",
+          "label": "Close button returns focus for course state",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F18",
+          "label": "Progress across two courses is independent and summed",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F19",
+          "label": "Reset zeroes all 18 flags and all progress displays",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F20",
+          "label": "Reload after reset remains zero",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "Q01",
+          "label": "No runtime exception or console error in the exercised paths",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "Q02",
+          "label": "No outbound HTTP/HTTPS/WS requests in file mode",
+          "passed": true,
+          "actual": true
+        }
+      ],
+      "errors": [],
+      "externalRequests": []
+    },
+    {
+      "viewport": {
+        "w": 390,
+        "h": 844,
+        "mobile": true
+      },
+      "dimensions": {
+        "width": 390,
+        "height": 844,
+        "client": 390,
+        "scroll": 390
+      },
+      "checks": [
+        {
+          "id": "V01",
+          "label": "Viewport dimensions and no horizontal page overflow",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F01",
+          "label": "Exact six cards and canonical data order",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V02",
+          "label": "Three desktop, two tablet, one phone column with disjoint card geometry",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A01",
+          "label": "Named filter group, label for search, live count and 44px touch targets",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V03",
+          "label": "Six local vector images loaded with nonempty alt texts",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F02",
+          "label": "All progress begins at zero in clean browser state",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F03-Design",
+          "label": "Design gives the exact two records and its single pressed button",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F03-Science",
+          "label": "Science gives the exact two records and its single pressed button",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F03-Code",
+          "label": "Code gives the exact two records and its single pressed button",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F04",
+          "label": "Case-insensitive title search with surrounding spaces",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F05",
+          "label": "Science plus keyword water yields exact intersection",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F06",
+          "label": "Design plus keyword water yields zero and clear-filters action",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F07",
+          "label": "Clear restores All, empty search, six cards and search focus",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F08",
+          "label": "Topic search returns the two Code courses",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A02",
+          "label": "Enter opens intended course and focuses labeled close",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "V04",
+          "label": "Dialog within viewport and body not horizontally overflowing",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F09",
+          "label": "Water detail matches data and exactly three independently labelled chapter checkboxes",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A03",
+          "label": "Keyboard Tab moves to the first chapter with a visible focus outline",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F10",
+          "label": "Keyboard Space toggles first chapter exactly 0/3 \u2192 1/3 and overall 1/18",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F11",
+          "label": "Toggling same checkbox again returns 1/3 \u2192 0/3",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F12",
+          "label": "All three checked caps at exactly 3/3; course complete 1/6",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F13",
+          "label": "Individual reversal leaves the other two checked and count 2/3",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F14",
+          "label": "Local storage records exact checked identity and no other course completion",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A04",
+          "label": "Escape closes reading view and restores originating course button focus",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F15",
+          "label": "Fresh navigation keeps precise 2/3 progress, other course zero",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F16",
+          "label": "Reopened detail retains the two exact saved checkbox identities",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-type",
+          "label": "Every detail matches the canonical title, art and all chapter text for type",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-type",
+          "label": "Close button returns focus for course type",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-water",
+          "label": "Every detail matches the canonical title, art and all chapter text for water",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-water",
+          "label": "Close button returns focus for course water",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-grid",
+          "label": "Every detail matches the canonical title, art and all chapter text for grid",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-grid",
+          "label": "Close button returns focus for course grid",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-color",
+          "label": "Every detail matches the canonical title, art and all chapter text for color",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-color",
+          "label": "Close button returns focus for course color",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-light",
+          "label": "Every detail matches the canonical title, art and all chapter text for light",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-light",
+          "label": "Close button returns focus for course light",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F17-state",
+          "label": "Every detail matches the canonical title, art and all chapter text for state",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "A05-state",
+          "label": "Close button returns focus for course state",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F18",
+          "label": "Progress across two courses is independent and summed",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F19",
+          "label": "Reset zeroes all 18 flags and all progress displays",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "F20",
+          "label": "Reload after reset remains zero",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "Q01",
+          "label": "No runtime exception or console error in the exercised paths",
+          "passed": true,
+          "actual": true
+        },
+        {
+          "id": "Q02",
+          "label": "No outbound HTTP/HTTPS/WS requests in file mode",
+          "passed": true,
+          "actual": true
+        }
+      ],
+      "errors": [],
+      "externalRequests": []
+    }
+  ]
+}
